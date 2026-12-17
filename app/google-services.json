@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "172672434017",
+    "project_id": "dapurvimi-8a158",
+    "storage_bucket": "dapurvimi-8a158.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172672434017:android:6cf7b89e11c1fb84fa4f20",
+        "android_client_info": {
+          "package_name": "com.example.dapurvimi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAyUEoitu0x6PM8Ia1zFWdFjmNNFzBoaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
